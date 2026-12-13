@@ -1,0 +1,27 @@
+{
+  "name": "シンロメモ｜進路希望・面談・模試の記録",
+  "short_name": "シンロメモ",
+  "description": "一人ずつのページ：進路希望（第1〜第3、学校・学科・就職など、いつの希望か）を記録すると変化が時系列に。面談の記録（二者・三者・保護者、話したこと・次までにすること）。模試・実力テスト（5教科の点・合計・偏差値）を入れると推移のグラフと、第",
+  "id": "/shinro-memo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
